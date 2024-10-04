@@ -1,3 +1,7 @@
+import utils.clients
+import utils.http_session
+import utils.transport
+import utils.session
 import streamlit as st
 import matplotlib.pyplot as plt
 import numpy as np
@@ -294,7 +298,7 @@ with col2:
     )
 
 with col3:
-    st.write('')
+    st.markdown("### Details")
     st.markdown(
         """
         <p>© GROUP 4 - BM3</p>
